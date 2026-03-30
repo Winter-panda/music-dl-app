@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# Environment — SECRETS
+.env.local
+.env*.local
+
+# Runtime data — gitignored
+.queue.json
+.stats.json
+.genres.json
+cookies.txt
+
+# Backups patches
+*.bak
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor
+.vscode/
+.idea/
+*.swp
